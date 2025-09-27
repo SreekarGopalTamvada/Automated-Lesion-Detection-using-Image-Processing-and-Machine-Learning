@@ -1,0 +1,2 @@
+# Automated-Lesion-Detection-using-Image-Processing-and-Machine-Learning
+Developed an image analysis pipeline to identify and segment lesions in medical images using OpenCV and scikit-image. The system preprocesses input images, applies segmentation, and extracts region-based features (area, shape, intensity). These features can later be fed into ML models (TensorFlow/PyTorch) for automated classification.
